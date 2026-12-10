@@ -1084,7 +1084,6 @@ class TimestampFileName:
 # NOTE: names should be globally unique
 NODE_CLASS_MAPPINGS = {
     "Ranbooru": Ranbooru,
-    "RandomPicturePath": RandomPicturePath,
     "PromptMix": PromptMix,
     "PromptLimit": PromptLimit,
     "PromptRandomWeight": PromptRandomWeight,
@@ -1098,7 +1097,6 @@ NODE_CLASS_MAPPINGS = {
 # A dictionary that contains the friendly/humanly readable titles for the nodes
 NODE_DISPLAY_NAME_MAPPINGS = {
     "Ranbooru": "Ranbooru",
-    "RandomPicturePath": "Random Picture Path",
     "PromptMix": "Prompt Mix",
     "PromptLimit": "Prompt Limit",
     "PromptRandomWeight": "Prompt Random Weight",
